@@ -2,4 +2,5 @@ How do I link this page to the first page?
 
 https://github.com/shaneberry/docker-get-started/wiki
 
-[main page](wiki)
+
+[Go to Page 2](page2)
