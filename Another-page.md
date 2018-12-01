@@ -3,4 +3,4 @@ How do I link this page to the first page?
 https://github.com/shaneberry/docker-get-started/wiki
 
 
-[Go to Page 2](page2)
+[Go to Page 2](Page 2)
